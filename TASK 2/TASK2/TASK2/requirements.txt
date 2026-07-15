@@ -1,0 +1,17 @@
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+openpyxl>=3.1.0
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Optional (recommended for production use):
+# imbalanced-learn>=0.11.0
+# This notebook includes a from-scratch SMOTE implementation
+# (see Section 2 of the notebook) so it runs without imbalanced-learn.
+# If imbalanced-learn is available in your environment, you may replace
+# the custom smote_oversample() function with imblearn.over_sampling.SMOTE
+# and wrap preprocessing in imblearn.pipeline.Pipeline for a fully
+# leakage-safe GridSearchCV, as recommended in the project reference material.
